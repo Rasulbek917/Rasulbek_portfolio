@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Rasulbek — Telegram Bot & Web Developer. I build modern websites, Telegram bots and useful digital solutions.">
+  <title>Rasulbek | Telegram Bot & Web Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar" id="navbar">
+    <nav class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>Rasulbek<span class="logo-bracket">/&gt;</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#github-section">GitHub</a></li>
+        <li><a href="#contact" class="nav-cta">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="hero-grid"></div>
+      <div class="hero-glow hero-glow-1"></div>
+      <div class="hero-glow hero-glow-2"></div>
+    </div>
+    <div class="container hero-container">
+      <div class="hero-content">
+        <p class="hero-greeting fade-in">Hi, I'm Rasulbek 👋</p>
+        <h1 class="hero-title fade-in delay-1">
+          Telegram Bot &amp;<br>
+          <span class="gradient-text">Web Developer</span>
+        </h1>
+        <p class="hero-subtitle fade-in delay-2">
+          I build modern websites, Telegram bots and useful digital solutions.
+        </p>
+        <div class="hero-tags fade-in delay-3">
+          <span class="tag">Telegram Bot Developer</span>
+          <span class="tag">Web Developer</span>
+          <span class="tag">JavaScript</span>
+          <span class="tag">Python</span>
+        </div>
+        <div class="hero-buttons fade-in delay-4">
+          <a href="#projects" class="btn btn-primary">View My Projects</a>
+          <a href="#contact" class="btn btn-outline">Contact Me</a>
+        </div>
+      </div>
+      <div class="hero-visual fade-in delay-2">
+        <div class="code-window glass">
+          <div class="code-window-header">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="code-filename">developer.js</span>
+          </div>
+          <pre class="code-content"><code><span class="code-keyword">const</span> <span class="code-var">developer</span> = {
+  <span class="code-prop">name</span>: <span class="code-string">"Rasulbek"</span>,
+  <span class="code-prop">role</span>: <span class="code-string">"Full-Stack Developer"</span>,
+  <span class="code-prop">skills</span>: [
+    <span class="code-string">"HTML"</span>, <span class="code-string">"CSS"</span>,
+    <span class="code-string">"JavaScript"</span>, <span class="code-string">"Python"</span>
+  ],
+  <span class="code-prop">passion</span>: <span class="code-string">"Building useful products"</span>,
+  <span class="code-prop">status</span>: <span class="code-string">"Always learning"</span>
+};
+
+<span class="code-keyword">while</span> (<span class="code-var">developer</span>.<span class="code-prop">learning</span>) {
+  <span class="code-var">developer</span>.<span class="code-fn">build</span>(<span class="code-string">"something amazing"</span>);
+}</code></pre>
+        </div>
+        <div class="floating-icons">
+          <div class="float-icon icon-1">{ }</div>
+          <div class="float-icon icon-2">&lt;/&gt;</div>
+          <div class="float-icon icon-3">⚡</div>
+        </div>
+      </div>
+    </div>
+    <a href="#about" class="scroll-indicator" aria-label="Scroll down">
+      <span></span>
+    </a>
+  </section>
+
+  <!-- About -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">About Me</span>
+        <h2 class="section-title">Who I Am</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-image glass">
+          <div class="about-avatar">
+            <span class="avatar-initials">R</span>
+          </div>
+          <div class="about-stats">
+            <div class="stat">
+              <span class="stat-number">4+</span>
+              <span class="stat-label">Projects</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number">9+</span>
+              <span class="stat-label">Skills</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number">∞</span>
+              <span class="stat-label">Learning</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-text">
+          <p class="about-intro">
+            Hi, I'm Rasulbek, a developer interested in web development, Telegram bots and automation. I work with HTML, CSS, JavaScript, Python, Node.js, Express.js, Git and Git Bash. I enjoy building useful digital products and turning ideas into working applications.
+          </p>
+          <p>
+            I'm not claiming to be an expert — I'm a developer with practical experience who is continuously improving. Every project teaches me something new, and I bring that growth mindset to everything I build for my clients.
+          </p>
+          <div class="about-highlights">
+            <div class="highlight-item">
+              <div class="highlight-icon">🤖</div>
+              <div>
+                <h4>Telegram Bots</h4>
+                <p>Custom bots for business automation and customer interaction</p>
+              </div>
+            </div>
+            <div class="highlight-item">
+              <div class="highlight-icon">🌐</div>
+              <div>
+                <h4>Web Development</h4>
+                <p>Responsive websites and web applications</p>
+              </div>
+            </div>
+            <div class="highlight-item">
+              <div class="highlight-icon">⚙️</div>
+              <div>
+                <h4>Automation</h4>
+                <p>Streamlining workflows with smart digital solutions</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="section skills" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Skills</span>
+        <h2 class="section-title">What I Work With</h2>
+        <p class="section-desc">Technologies I've gained practical experience with — always learning and improving.</p>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-card glass" data-skill="85">
+          <div class="skill-icon">🌐</div>
+          <h3>HTML</h3>
+          <div class="skill-bar"><div class="skill-progress"></div></div>
+          <span class="skill-level">Practical Experience</span>
+        </div>
+        <div class="skill-card glass" data-skill="82">
+          <div class="skill-icon">🎨</div>
+          <h3>CSS</h3>
+          <div class="skill-bar"><div class="skill-progress"></div></div>
+          <span class="skill-level">Practical Experience</span>
+        </div>
+        <div class="skill-card glass" data-skill="80">
+          <div class="skill-icon">⚡</div>
+          <h3>JavaScript</h3>
+          <div class="skill-bar"><div class="skill-progress"></div></div>
+          <span class="skill-level">Practical Experience</span>
+        </div>
+        <div class="skill-card glass" data-skill="75">
+          <div class="skill-icon">🐍</div>
+          <h3>Python</h3>
+          <div class="skill-bar"><div class="skill-progress"></div></div>
+          <span class="skill-level">Growing</span>
+        </div>
+        <div class="skill-card glass" data-skill="70">
+          <div class="skill-icon">🟢</div>
+          <h3>Node.js</h3>
+          <div class="skill-bar"><div class="skill-progress"></div></div>
+          <span class="skill-level">Growing</span>
+        </div>
+        <div class="skill-card glass" data-skill="68">
+          <div class="skill-icon">🚀</div>
+          <h3>Express.js</h3>
+          <div class="skill-bar"><div class="skill-progress"></div></div>
+          <span class="skill-level">Growing</span>
+        </div>
+        <div class="skill-card glass" data-skill="78">
+          <div class="skill-icon">📦</div>
+          <h3>Git</h3>
+          <div class="skill-bar"><div class="skill-progress"></div></div>
+          <span class="skill-level">Practical Experience</span>
+        </div>
+        <div class="skill-card glass" data-skill="75">
+          <div class="skill-icon">💻</div>
+          <h3>Git Bash</h3>
+          <div class="skill-bar"><div class="skill-progress"></div></div>
+          <span class="skill-level">Practical Experience</span>
+        </div>
+        <div class="skill-card glass" data-skill="80">
+          <div class="skill-icon">⌨️</div>
+          <h3>Terminal / CLI</h3>
+          <div class="skill-bar"><div class="skill-progress"></div></div>
+          <span class="skill-level">Practical Experience</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section class="section projects" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Portfolio</span>
+        <h2 class="section-title">My Projects</h2>
+        <p class="section-desc">A selection of projects I've built — from business tools to educational platforms.</p>
+      </div>
+      <div class="projects-grid">
+
+        <article class="project-card glass">
+          <div class="project-image project-image-1">
+            <div class="project-overlay">
+              <span class="project-badge">Web App</span>
+            </div>
+          </div>
+          <div class="project-content">
+            <h3>SavdoPro</h3>
+            <p>A web-based business and sales management project designed to help businesses track sales, manage inventory and streamline daily operations.</p>
+            <div class="project-tech">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+              <span>Node.js</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="btn btn-sm btn-primary project-demo">Demo</a>
+              <a href="#" class="btn btn-sm btn-outline project-github">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card glass">
+          <div class="project-image project-image-2">
+            <div class="project-overlay">
+              <span class="project-badge">Education</span>
+            </div>
+          </div>
+          <div class="project-content">
+            <h3>IT Learn</h3>
+            <p>An educational website for learning programming and practicing JavaScript. Features interactive lessons and hands-on coding exercises.</p>
+            <div class="project-tech">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="btn btn-sm btn-primary project-demo">Demo</a>
+              <a href="#" class="btn btn-sm btn-outline project-github">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card glass">
+          <div class="project-image project-image-3">
+            <div class="project-overlay">
+              <span class="project-badge">Telegram</span>
+            </div>
+          </div>
+          <div class="project-content">
+            <h3>Telegram Bots</h3>
+            <p>Custom Telegram bots for businesses, including ordering systems, notifications, automation and customer interaction solutions.</p>
+            <div class="project-tech">
+              <span>Python</span>
+              <span>Node.js</span>
+              <span>Telegram API</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="btn btn-sm btn-primary project-demo">Demo</a>
+              <a href="#" class="btn btn-sm btn-outline project-github">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card glass">
+          <div class="project-image project-image-4">
+            <div class="project-overlay">
+              <span class="project-badge">Web</span>
+            </div>
+          </div>
+          <div class="project-content">
+            <h3>Other Web Projects</h3>
+            <p>A collection of smaller web development projects built with HTML, CSS and JavaScript — landing pages, portfolios, and interactive UI components.</p>
+            <div class="project-tech">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="btn btn-sm btn-primary project-demo">Demo</a>
+              <a href="#" class="btn btn-sm btn-outline project-github">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="section services" id="services">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Services</span>
+        <h2 class="section-title">What I Offer</h2>
+        <p class="section-desc">Professional development services tailored to your business needs.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card glass">
+          <div class="service-icon">🤖</div>
+          <h3>Telegram Bot Development</h3>
+          <p>Custom bots for ordering, notifications, customer support and business automation on Telegram.</p>
+        </div>
+        <div class="service-card glass">
+          <div class="service-icon">🌐</div>
+          <h3>Website Development</h3>
+          <p>Modern, responsive websites built with clean code and professional design for any purpose.</p>
+        </div>
+        <div class="service-card glass">
+          <div class="service-icon">⚙️</div>
+          <h3>Business Automation</h3>
+          <p>Automate repetitive tasks and workflows to save time and improve business efficiency.</p>
+        </div>
+        <div class="service-card glass">
+          <div class="service-icon">📄</div>
+          <h3>Landing Page Development</h3>
+          <p>High-converting landing pages designed to showcase your product or service effectively.</p>
+        </div>
+        <div class="service-card glass">
+          <div class="service-icon">💼</div>
+          <h3>Telegram Business Solutions</h3>
+          <p>Complete Telegram-based solutions for businesses — from shop bots to CRM integrations.</p>
+        </div>
+        <div class="service-card glass">
+          <div class="service-icon">⚡</div>
+          <h3>JavaScript Development</h3>
+          <p>Interactive web features, dynamic UIs and frontend logic built with modern JavaScript.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GitHub / Developer Section -->
+  <section class="section github-section" id="github-section">
+    <div class="container">
+      <div class="github-card glass">
+        <div class="github-content">
+          <div class="github-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="48" height="48">
+              <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.395-.135-.345-.72-1.695-1.23-2.025-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+            </svg>
+          </div>
+          <div>
+            <h2>Open Source &amp; Code</h2>
+            <p>I share my work on GitHub and continuously build new projects. Check out my repositories to see my coding style and recent work.</p>
+            <div class="github-stats">
+              <div class="github-stat">
+                <span class="github-stat-num">—</span>
+                <span class="github-stat-label">Repositories</span>
+              </div>
+              <div class="github-stat">
+                <span class="github-stat-num">—</span>
+                <span class="github-stat-label">Projects</span>
+              </div>
+              <div class="github-stat">
+                <span class="github-stat-num">Active</span>
+                <span class="github-stat-label">Status</span>
+              </div>
+            </div>
+            <a href="#" class="btn btn-primary github-link">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+                <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.395-.135-.345-.72-1.695-1.23-2.025-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+              </svg>
+              View GitHub Profile
+            </a>
+          </div>
+        </div>
+        <div class="github-terminal">
+          <div class="terminal-header">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span>bash — git</span>
+          </div>
+          <div class="terminal-body">
+            <p><span class="t-prompt">$</span> git clone https://github.com/username/project</p>
+            <p><span class="t-success">Cloning into 'project'...</span></p>
+            <p><span class="t-prompt">$</span> cd project && npm install</p>
+            <p><span class="t-success">✓ Dependencies installed</span></p>
+            <p><span class="t-prompt">$</span> npm run dev</p>
+            <p><span class="t-info">→ Server running on localhost:3000</span></p>
+            <p class="t-cursor"><span class="t-prompt">$</span> <span class="blink">_</span></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Contact</span>
+        <h2 class="section-title">Let's Work Together</h2>
+        <p class="section-desc">Have a project in mind? Reach out and let's build something useful together.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <p class="contact-text">
+            I'm available for freelance work on Fiverr and direct collaboration via Telegram. Whether you need a Telegram bot, a website, or a custom digital solution — I'd love to hear about your project.
+          </p>
+          <div class="contact-cards">
+            <a href="#" class="contact-card glass">
+              <div class="contact-card-icon telegram">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28">
+                  <path d="M11.944 0A12 12 0 000 12a12 12 0 0012 12 12 12 0 0012-12A12 12 0 0012 0a12 12 0 00-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 01.171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+                </svg>
+              </div>
+              <div>
+                <h4>Telegram</h4>
+                <p>@rasulbek_web</p>
+              </div>
+            </a>
+            <a href="#" class="contact-card glass">
+              <div class="contact-card-icon github">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28">
+                  <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.395-.135-.345-.72-1.695-1.23-2.025-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+                </svg>
+              </div>
+              <div>
+                <h4>GitHub</h4>
+                <p>github.com/Rasulbek917</p>
+              </div>
+            </a>
+            <a href="#" class="contact-card glass">
+              <div class="contact-card-icon fiverr">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28">
+                  <path d="M23.004 8.435a.982.982 0 00-.916-.62h-3.787c-.028-2.002-1.649-3.623-3.651-3.651V.435a.982.982 0 00-.62-.916.982.982 0 00-1.064.276l-9.129 9.129a.982.982 0 000 1.388l9.129 9.129a.982.982 0 001.388 0 .982.982 0 00.276-1.064v-3.787c2.002-.028 3.623-1.649 3.651-3.651h3.787a.982.982 0 00.916-.62.982.982 0 00-.276-1.064L23.004 8.435z"/>
+                </svg>
+              </div>
+              <div>
+                <h4>Fiverr</h4>
+                <p>fiverr.com/rasulbek_784</p>
+              </div>
+            </a>
+          </div>
+        </div>
+        <form class="contact-form glass" id="contactForm">
+          <h3>Send a Message</h3>
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="your@email.com" required>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <a href="#hero" class="nav-logo">
+          <span class="logo-bracket">&lt;</span>Rasulbek<span class="logo-bracket">/&gt;</span>
+        </a>
+        <p>Telegram Bot &amp; Web Developer</p>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-social">
+        <h4>Connect</h4>
+        <div class="social-icons">
+          <a href="#" aria-label="Telegram">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22">
+              <path d="M11.944 0A12 12 0 000 12a12 12 0 0012 12 12 12 0 0012-12A12 12 0 0012 0a12 12 0 00-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 01.171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+            </svg>
+          </a>
+          <a href="#" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22">
+              <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.395-.135-.345-.72-1.695-1.23-2.025-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+            </svg>
+          </a>
+          <a href="#" aria-label="Fiverr">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22">
+              <path d="M23.004 8.435a.982.982 0 00-.916-.62h-3.787c-.028-2.002-1.649-3.623-3.651-3.651V.435a.982.982 0 00-.62-.916.982.982 0 00-1.064.276l-9.129 9.129a.982.982 0 000 1.388l9.129 9.129a.982.982 0 001.388 0 .982.982 0 00.276-1.064v-3.787c2.002-.028 3.623-1.649 3.651-3.651h3.787a.982.982 0 00.916-.62.982.982 0 00-.276-1.064L23.004 8.435z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2026 Rasulbek. Built with HTML, CSS &amp; JavaScript.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
